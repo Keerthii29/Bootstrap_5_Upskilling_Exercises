@@ -1,0 +1,32 @@
+// Variables
+$primary-color: #0d6efd;
+$secondary-color: #198754;
+$text-color: white;
+$padding-size: 20px;
+
+// Body Style
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+// Container Style
+.container {
+  background-color: $primary-color;
+  color: $text-color;
+  padding: $padding-size;
+  border-radius: 10px;
+}
+
+// Button Style
+.btn-custom {
+  background-color: $secondary-color;
+  color: $text-color;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
